@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sun Cycle España S.L. | Neutral solar consulting in Valencia</title>
+  <meta name="description" content="Neutral, independent solar energy consulting for businesses and farms in the Valencia region. Fictional company, student project at HAW Landshut.">
+  <meta name="theme-color" content="#0B2A4A">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="images/logo-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Sun Cycle España, back to top">
+        <img src="images/logo-mark.png" alt="" width="40" height="40">
+        <span>Sun Cycle España</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#clients">Who we work for</a></li>
+          <li><a href="#process">How it works</a></li>
+          <li><a href="#team">Our team</a></li>
+          <li><a class="nav-cta" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- 1. Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <img class="hero-logo" src="images/logo.png" alt="Sun Cycle logo" width="1200" height="375">
+        <p class="hero-company">Sun Cycle España S.L.</p>
+        <h1 id="hero-title">Your neutral partner for solar energy in Spain</h1>
+        <p class="lead">We help businesses and farms in the Valencia region plan the right solar solution. We do not sell panels, so our advice stays independent.</p>
+        <a class="button" href="#contact">Book your free solar check</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 640 720" preserveAspectRatio="xMidYMid slice" focusable="false">
+          <defs>
+            <linearGradient id="sun" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#F9D423"/><stop offset="1" stop-color="#F59A5B"/>
+            </linearGradient>
+            <linearGradient id="sunarc" gradientUnits="userSpaceOnUse" x1="80" y1="0" x2="560" y2="0">
+              <stop offset="0" stop-color="#F9D423"/><stop offset="1" stop-color="#F59A5B"/>
+            </linearGradient>
+            <clipPath id="sky"><rect width="640" height="430"/></clipPath>
+          </defs>
+          <rect width="640" height="720" fill="#0B2A4A"/>
+          <g clip-path="url(#sky)">
+            <circle cx="320" cy="430" r="104" fill="url(#sun)"/>
+            <g fill="none" stroke="url(#sunarc)" stroke-width="20">
+              <circle cx="320" cy="430" r="150"/>
+              <circle cx="320" cy="430" r="206" opacity=".7"/>
+              <circle cx="320" cy="430" r="262" opacity=".4"/>
+              <circle cx="320" cy="430" r="318" opacity=".18"/>
+            </g>
+          </g>
+          <!-- Solar panel field in perspective -->
+          <path d="M0 430H640V720H0Z" fill="#123B63"/>
+          <g stroke="#FDFCF8" stroke-opacity=".5" stroke-width="2.5" fill="none">
+            <path d="M0 430H640M0 456H640M0 493H640M0 545H640M0 618H640"/>
+            <path d="M320 430V720M284 430L220 720M356 430L420 720M248 430L120 720M392 430L520 720M212 430L20 720M428 430L620 720M176 430L-80 720M464 430L720 720M140 430L-180 720M500 430L820 720M104 430L-280 720M536 430L920 720M68 430L-380 720M572 430L1020 720M32 430L-480 720M608 430L1120 720"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+    <div class="sun-line" aria-hidden="true"></div>
+
+    <!-- 2. About us -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div class="prose">
+          <h2 id="about-title">About us</h2>
+          <p>Sun Cycle España S.L. is an independent solar energy consultancy. We started with a simple idea: people who think about solar should get honest advice from someone who does not want to sell them panels.</p>
+          <p>Going solar raises many questions. How big should the system be? What can it save? Who should install it? We help you find clear answers, and then we connect you with trusted local installer partners.</p>
+          <p>Our home is Valencia, a region with lots of sun, strong businesses and a long tradition of agriculture. As a local team, we are always close to our clients.</p>
+        </div>
+
+        <div class="parent-card">
+          <h3>Our German parent company</h3>
+          <p>We are a 100% subsidiary of Sun Cycle AG in Germany. We share the same promise: neutral advice that puts the client first.</p>
+          <!-- Simulated web address (.example is reserved and cannot be a real site) -->
+          <p class="web">www.suncycle-ag.example</p>
+          <div class="fact">
+            <p class="fact-number">56.65 GW</p>
+            <p>of solar PV installed in Spain by June 2026</p>
+            <p class="source">Source: Invest in Spain</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Services -->
+    <section class="section section-white" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="services-title">Services</h2>
+          <p class="lead">We guide you from the first question to a running solar system. Our partners install it, and we stay on your side.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service service-main">
+            <h3>Free solar check</h3>
+            <p>We visit your site, look at your roof or land, and talk about your energy use. You get a first estimate of how much you could save.</p>
+            <p>The check is free of charge.</p>
+            <a class="button" href="#contact">Book your free solar check</a>
+          </article>
+          <article class="service">
+            <h3>Solar planning and savings analysis</h3>
+            <p>We work out which solar solution fits your site and your energy needs, and show you the expected savings in clear numbers.</p>
+          </article>
+          <article class="service">
+            <h3>Installer matching</h3>
+            <p>We connect you with trusted local installer partners and help you compare their offers from a neutral point of view.</p>
+          </article>
+          <article class="service">
+            <h3>Support after installation</h3>
+            <p>We stay in contact when your system is running, answer your questions and help you get the most from it.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Who we work for -->
+    <section class="section" id="clients" aria-labelledby="clients-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="clients-title">Who we work for</h2>
+          <p class="lead">Our main clients are businesses and farms in the Valencia region.</p>
+        </div>
+        <div class="clients-grid">
+          <article class="client">
+            <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M8 56V28l16-10v10l16-10v10l16-10v38ZM4 56h56M20 56V44h10v12M40 42h8"/></svg>
+            <h3>Businesses</h3>
+            <p>Companies with roofs, halls or parking areas that could produce their own electricity and lower their energy costs.</p>
+          </article>
+          <article class="client">
+            <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M4 56h56M32 56V26M32 38c-12 0-18-6-18-16 12 0 18 6 18 16ZM32 30c0-10 6-18 18-18 0 12-6 18-18 18Z"/></svg>
+            <h3>Farms</h3>
+            <p>Farms that use energy for irrigation, cooling or machines, and have roofs or land that could work for solar.</p>
+          </article>
+          <article class="client client-later">
+            <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M6 32 32 10l26 22M14 26v30h36V26M26 56V40h12v16"/></svg>
+            <h3>Private households <span class="tag">Later</span></h3>
+            <p>We start with businesses and farms. Private households are the next step in our plan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. How it works -->
+    <section class="section section-white" id="process" aria-labelledby="process-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="process-title">How it works</h2>
+          <p class="lead">Four simple steps, with one neutral partner at your side.</p>
+        </div>
+        <ol class="steps">
+          <li><h3>Contact</h3><p>Send us a short message about your site and what you would like to know.</p></li>
+          <li><h3>Free solar check</h3><p>We visit your site and give you a first estimate of your possible savings.</p></li>
+          <li><h3>Offer and installer match</h3><p>You receive a clear plan, and we connect you with a suitable local installer.</p></li>
+          <li><h3>Installation and follow-up</h3><p>The installer builds your system. We check in with you and help with open questions.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6. Team -->
+    <section class="section" id="team" aria-labelledby="team-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="team-title">Our team</h2>
+          <p class="lead">Seven people, each with a clear role in bringing Sun Cycle to Spain.</p>
+        </div>
+        <ul class="team-grid">
+          <li class="member member-lead"><span class="avatar" aria-hidden="true">MM</span><div><h3>Molka Mansouri</h3><p class="role">CEO</p><p>Sets the company strategy, leads the overall management and drives our growth in Europe.</p></div></li>
+          <li class="member"><span class="avatar" aria-hidden="true">SD</span><div><h3>Stella Dakem</h3><p class="role">CFO / Finance</p><p>Plans our capital and budgets, and prepares the financial projections for the company.</p></div></li>
+          <li class="member"><span class="avatar" aria-hidden="true">BC</span><div><h3>Bor-Jen Chen</h3><p class="role">CMO / Marketing</p><p>Looks after the brand, our communication and the website, and brings in new leads.</p></div></li>
+          <li class="member"><span class="avatar" aria-hidden="true">YC</span><div><h3>Yu-Ting Chang</h3><p class="role">Sales &amp; Business Development</p><p>Leads negotiations, builds partnerships and coordinates legal questions.</p></div></li>
+          <li class="member"><span class="avatar" aria-hidden="true">FA</span><div><h3>Felix Angermaier</h3><p class="role">Engineering / Technical Operations</p><p>Plans solar systems and works on the technical side of our projects.</p></div></li>
+          <li class="member"><span class="avatar" aria-hidden="true">AH</span><div><h3>Ayoub Hajri</h3><p class="role">Engineering / Technical Operations</p><p>Carries out technical assessments and coordinates installation with our partner installers.</p></div></li>
+          <li class="member"><span class="avatar" aria-hidden="true">WR</span><div><h3>Wassim Rezgui</h3><p class="role">COO / Operations</p><p>Manages daily operations and local processes, and takes care of stakeholder relations.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 7. Contact -->
+    <div class="sun-line" aria-hidden="true"></div>
+    <section class="section section-navy" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div>
+          <h2 id="contact-title">Contact</h2>
+          <p class="lead">Book your free solar check. Tell us a little about your site, and we start with a site visit and a savings estimate.</p>
+          <address>
+            <strong>Sun Cycle España S.L.</strong><br>
+            Valencia, Spain<br><br>
+            <!-- Simulated email (.example is reserved and cannot be a real address) -->
+            Email: info@suncycle-espana.example
+          </address>
+        </div>
+        <form class="contact-form" id="contact-form" action="#contact">
+          <p class="form-note">All fields are required.</p>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="type">Type of client</label>
+            <select id="type" name="type" required>
+              <option value="">Please choose</option>
+              <option>Business</option>
+              <option>Farm</option>
+              <option>Private household</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <button class="button" type="submit">Book your free solar check</button>
+          <p class="form-note">Demo form for a student project. It does not send or save your data.</p>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Fictional company – student project, Principles of Business Administration, HAW Landshut, WS 2026/27</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
